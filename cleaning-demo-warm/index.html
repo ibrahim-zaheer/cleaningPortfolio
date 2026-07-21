@@ -1,0 +1,919 @@
+<!--
+=======================================================================
+  HOW TO RESKIN THIS FOR A REAL CLIENT:
+  1. Replace the BUSINESS INFO block below with the real company's
+     name, tagline, phone, email, address, and service area.
+  2. Swap every file in /images with the client's real photos
+     (keep the same filenames to avoid touching the HTML).
+  3. Adjust the CSS variables at the top of styles.css if the client
+     has existing brand colors — change :root values only.
+  4. Replace the form's placeholder action with a real form handler
+     (Formspree, Netlify Forms, or EmailJS — see TODO comment in form).
+  5. Update the testimonials, pricing, and services list to match
+     what the client actually offers and charges.
+=======================================================================
+-->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <!-- ===== SEO ===== -->
+  <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+  <title>Hometown Shine Cleaning | Residential &amp; Commercial Cleaning – Maplewood, OH</title>
+  <meta name="description" content="Hometown Shine Cleaning offers professional residential and light-commercial cleaning services in Maplewood, OH and surrounding areas. Licensed, insured, and 100% satisfaction guaranteed. Get a free quote today!" />
+  <!-- ===== END BUSINESS INFO ===== -->
+
+  <meta name="robots" content="index, follow" />
+  <link rel="canonical" href="https://www.hometownshine.com/" />
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Hometown Shine Cleaning | Maplewood's Trusted Cleaning Service" />
+  <meta property="og:description" content="Family-run residential &amp; commercial cleaning in Maplewood, OH. Licensed, insured, eco-friendly. Free quotes — call (614) 555-0198." />
+  <meta property="og:url" content="https://www.hometownshine.com/" />
+
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+</head>
+
+<body>
+
+<!-- ======================================================
+     STICKY HEADER
+     ====================================================== -->
+<header id="site-header" role="banner">
+  <div class="container header-inner">
+
+    <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+    <a href="#hero" class="logo" aria-label="Hometown Shine Cleaning — Home">
+      <div class="logo-icon" aria-hidden="true">✨</div>
+      <div class="logo-text">
+        Hometown Shine
+        <span>Cleaning Co.</span>
+      </div>
+    </a>
+    <!-- ===== END BUSINESS INFO ===== -->
+
+    <nav class="nav-links" aria-label="Primary navigation">
+      <a href="#services">Services</a>
+      <a href="#about">About Us</a>
+      <a href="#testimonials">Reviews</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <div class="nav-right">
+      <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+      <a href="tel:+16145550198" class="nav-phone" aria-label="Call us at (614) 555-0198">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58L3.654 1.328z"/></svg>
+        (614) 555-0198
+      </a>
+      <!-- ===== END BUSINESS INFO ===== -->
+      <a href="#contact" class="btn btn--primary">Get a Free Quote</a>
+    </div>
+
+    <button class="hamburger" id="hamburger-btn" aria-label="Open mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<!-- Mobile Menu -->
+<nav id="mobile-menu" class="mobile-menu" aria-label="Mobile navigation" aria-hidden="true">
+  <a href="#services" class="mobile-nav-link">Services</a>
+  <a href="#about" class="mobile-nav-link">About Us</a>
+  <a href="#testimonials" class="mobile-nav-link">Reviews</a>
+  <a href="#gallery" class="mobile-nav-link">Gallery</a>
+  <a href="#pricing" class="mobile-nav-link">Pricing</a>
+  <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+  <a href="tel:+16145550198" class="mobile-nav-link">📞 (614) 555-0198</a>
+  <!-- ===== END BUSINESS INFO ===== -->
+  <a href="#contact" class="btn btn--primary" style="margin-top:.5rem;text-align:center;">Get a Free Quote</a>
+</nav>
+
+
+<!-- ======================================================
+     MAIN CONTENT
+     ====================================================== -->
+<main id="main-content">
+
+  <!-- ===================================================
+       1. HERO SECTION
+       =================================================== -->
+  <section id="hero" aria-labelledby="hero-heading">
+    <div class="hero-bg">
+      <!-- Clean home interior image — swap for client's photo -->
+      <img
+        src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=1600&q=80&auto=format&fit=crop"
+        alt="A beautifully cleaned, bright and welcoming living room with gleaming floors and fresh flowers"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge" aria-hidden="true">✨ Maplewood's Favorite Cleaners</div>
+
+        <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+        <h1 id="hero-heading" class="hero-title">
+          Your Home, <em>Sparkling Clean</em>.<br>
+          Every Single Time.
+        </h1>
+
+        <p class="hero-sub">
+          We're a family-run cleaning team right here in Maplewood —
+          your neighbors who treat every home like our own.
+          Trusted by 500+ families across the county since 2015.
+        </p>
+        <!-- ===== END BUSINESS INFO ===== -->
+
+        <div class="hero-ctas">
+          <a href="#contact" class="btn btn--primary" id="hero-quote-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M14 1a1 1 0 0 1 1 1v8a1 1 0 0 1-1 1H4.414A2 2 0 0 0 3 11.586l-2 2V2a1 1 0 0 1 1-1h12zM2 0a2 2 0 0 0-2 2v12.793a.5.5 0 0 0 .854.353l2.853-2.853A1 1 0 0 1 4.414 12H14a2 2 0 0 0 2-2V2a2 2 0 0 0-2-2H2z"/></svg>
+            Get a Free Quote
+          </a>
+          <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+          <a href="tel:+16145550198" class="btn btn--outline" id="hero-call-btn">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58L3.654 1.328z"/></svg>
+            Call (614) 555-0198
+          </a>
+          <!-- ===== END BUSINESS INFO ===== -->
+        </div>
+
+        <!-- Trust Badges -->
+        <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+        <div class="trust-badges" role="list" aria-label="Trust indicators">
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M5.338 1.59a61.44 61.44 0 0 0-2.837.856.481.481 0 0 0-.328.39c-.554 4.157.726 7.19 2.253 9.188a10.725 10.725 0 0 0 2.287 2.233c.346.244.652.42.893.533.12.057.218.095.293.118a.55.55 0 0 0 .101.025.615.615 0 0 0 .1-.025c.076-.023.174-.061.294-.118.24-.113.547-.29.893-.533a10.726 10.726 0 0 0 2.287-2.233c1.527-1.997 2.807-5.031 2.253-9.188a.48.48 0 0 0-.328-.39c-.651-.213-1.75-.56-2.837-.855C9.552 1.29 8.531 1.067 8 1.067c-.53 0-1.552.223-2.662.524z"/></svg>
+            Licensed &amp; Insured
+          </div>
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 15A7 7 0 1 1 8 1a7 7 0 0 1 0 14zm0 1A8 8 0 1 0 8 0a8 8 0 0 0 0 16z"/><path d="M10.97 4.97a.235.235 0 0 0-.02.022L7.477 9.417 5.384 7.323a.75.75 0 0 0-1.06 1.06L6.97 11.03a.75.75 0 0 0 1.079-.02l3.992-4.99a.75.75 0 0 0-1.071-1.05z"/></svg>
+            500+ Happy Homes
+          </div>
+          <div class="trust-badge" role="listitem">
+            <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 3.5a.5.5 0 0 0-1 0V9a.5.5 0 0 0 .252.434l3.5 2a.5.5 0 0 0 .496-.868L8 8.71V3.5z"/><path d="M8 16A8 8 0 1 0 8 0a8 8 0 0 0 0 16zm7-8A7 7 0 1 1 1 8a7 7 0 0 1 14 0z"/></svg>
+            Same-Day Service Available
+          </div>
+        </div>
+        <!-- ===== END BUSINESS INFO ===== -->
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       2. SERVICES SECTION
+       =================================================== -->
+  <section id="services" aria-labelledby="services-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">What We Offer</span>
+        <h2 id="services-heading" class="section-title">Cleaning Services for Every Need</h2>
+        <p class="section-sub">
+          From weekly tidying to full deep cleans, we've got a service that fits your schedule, your space, and your budget.
+        </p>
+      </div>
+
+      <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+      <div class="services-grid">
+
+        <article class="service-card fade-in" id="service-regular">
+          <div class="service-icon" aria-hidden="true">🏠</div>
+          <h3>Regular House Cleaning</h3>
+          <p>Weekly, bi-weekly, or monthly recurring cleans to keep your home consistently fresh. We handle dusting, vacuuming, mopping, bathrooms, and kitchens — every visit, no shortcuts.</p>
+        </article>
+
+        <article class="service-card fade-in fade-in-delay-1" id="service-deep">
+          <div class="service-icon" aria-hidden="true">✨</div>
+          <h3>Deep Cleaning</h3>
+          <p>A head-to-toe scrub for homes that need extra attention. We tackle baseboards, inside appliances, grout lines, ceiling fans, and all the spots regular cleaning skips.</p>
+        </article>
+
+        <article class="service-card fade-in fade-in-delay-2" id="service-movein">
+          <div class="service-icon" aria-hidden="true">📦</div>
+          <h3>Move-In / Move-Out Cleaning</h3>
+          <p>Start or finish a move on the right foot. We prepare vacant properties for new occupants or restore your old place to spotless condition so you get your full deposit back.</p>
+        </article>
+
+        <article class="service-card fade-in fade-in-delay-3" id="service-commercial">
+          <div class="service-icon" aria-hidden="true">🏢</div>
+          <h3>Office &amp; Commercial Cleaning</h3>
+          <p>Professional, reliable cleaning for small offices, retail spaces, and light-commercial properties. We work around your hours so your team always walks into a clean workspace.</p>
+        </article>
+
+        <article class="service-card fade-in fade-in-delay-4" id="service-postconstruction">
+          <div class="service-icon" aria-hidden="true">🔨</div>
+          <h3>Post-Construction Cleanup</h3>
+          <p>Renovation dust and construction debris are no match for our crew. We remove fine dust, adhesive residue, plaster, and packaging so your new space is ready to move into.</p>
+        </article>
+
+        <article class="service-card fade-in fade-in-delay-5" id="service-carpet">
+          <div class="service-icon" aria-hidden="true">🧼</div>
+          <h3>Carpet &amp; Upholstery Cleaning</h3>
+          <p>Revive your rugs, sofas, and chairs with our hot-water extraction cleaning. We lift stains, eliminate odors, and restore fabric colors — no harsh chemical smells left behind.</p>
+        </article>
+
+      </div>
+      <!-- ===== END BUSINESS INFO ===== -->
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       3. ABOUT SECTION
+       =================================================== -->
+  <section id="about" aria-labelledby="about-heading">
+    <div class="container">
+      <div class="about-grid">
+
+        <!-- Photo Column -->
+        <div class="about-photo-wrap fade-in">
+          <div class="about-photo-blob">
+            <!-- Team/staff photo — swap for client's real team photo -->
+            <img
+              src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=700&q=80&auto=format&fit=crop"
+              alt="Maria and Tom Chen, owners of Hometown Shine Cleaning, smiling in a freshly cleaned kitchen"
+              loading="lazy"
+            />
+          </div>
+          <div class="about-accent-circle" aria-hidden="true"></div>
+          <div class="about-badge-float" aria-hidden="true">
+            <div class="big-num">10+</div>
+            <div class="small-text">Years Serving<br>Maplewood</div>
+          </div>
+        </div>
+
+        <!-- Text Column -->
+        <div class="about-content">
+          <span class="section-label">Our Story</span>
+          <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+          <h2 id="about-heading" class="section-title">We're Your Neighbors, Not Just Your Cleaners</h2>
+          <p class="about-story">
+            Hometown Shine Cleaning was started in 2015 by Maria and Tom Chen right here in Maplewood with
+            one simple idea: treat every home like it's our own. What began as a two-person operation out of
+            our family minivan has grown into a trusted team of 12 local cleaners — but the heart hasn't
+            changed one bit. We still show up on time, we still send the same familiar faces, and we still
+            care deeply about the people whose homes we walk into. Many of our clients have been with us
+            since week one, and that loyalty means everything to us.
+          </p>
+          <!-- ===== END BUSINESS INFO ===== -->
+
+          <!-- Why Choose Us -->
+          <div class="why-choose-list" role="list" aria-label="Why choose Hometown Shine Cleaning">
+
+            <div class="why-choose-item fade-in" role="listitem">
+              <div class="why-icon" aria-hidden="true">🛡️</div>
+              <div>
+                <h4>Insured &amp; Bonded — Always</h4>
+                <p>Every team member is fully insured and background-checked. You can open your door with complete peace of mind.</p>
+              </div>
+            </div>
+
+            <div class="why-choose-item fade-in fade-in-delay-1" role="listitem">
+              <div class="why-icon" aria-hidden="true">🌿</div>
+              <div>
+                <h4>Eco-Friendly Products</h4>
+                <p>We use plant-based, non-toxic cleaning solutions that are safe for kids, pets, and the planet — without sacrificing cleaning power.</p>
+              </div>
+            </div>
+
+            <div class="why-choose-item fade-in fade-in-delay-2" role="listitem">
+              <div class="why-icon" aria-hidden="true">⭐</div>
+              <div>
+                <h4>100% Satisfaction Guarantee</h4>
+                <p>Not happy with something? Tell us within 24 hours and we'll come back and make it right — free, no questions asked.</p>
+              </div>
+            </div>
+
+            <div class="why-choose-item fade-in fade-in-delay-3" role="listitem">
+              <div class="why-icon" aria-hidden="true">📅</div>
+              <div>
+                <h4>Flexible Scheduling</h4>
+                <p>Morning, afternoon, evenings, or weekends — we work around your life, not the other way around.</p>
+              </div>
+            </div>
+
+          </div>
+
+          <div style="margin-top: var(--space-lg);">
+            <a href="#contact" class="btn btn--green" id="about-cta-btn">Book Your First Clean</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       4. TESTIMONIALS SECTION
+       =================================================== -->
+  <section id="testimonials" aria-labelledby="testimonials-heading">
+    <div class="container testimonials-inner">
+      <div class="section-header section-header--center">
+        <span class="section-label" style="background:rgba(255,255,255,0.18);color:#fff;">What Neighbors Are Saying</span>
+        <h2 id="testimonials-heading" class="section-title">Real Reviews from Real Families</h2>
+        <p class="section-sub">
+          We let our work — and our customers — speak for us. Here's what a few of our neighbors had to say.
+        </p>
+      </div>
+
+      <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+      <div class="testimonials-grid">
+
+        <article class="testimonial-card fade-in" id="testimonial-1">
+          <div class="stars" aria-label="5 out of 5 stars" role="img">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "Maria's team has been cleaning our house every two weeks for three years now. I cannot say enough — they're thorough, honest, and they remember every little preference we have. It genuinely feels like family coming over. I'd give them six stars if I could."
+          </blockquote>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=100&h=100&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Jennifer R., a satisfied customer from Maplewood, OH"
+              loading="lazy"
+            />
+            <div class="author-info">
+              <strong>Jennifer R.</strong>
+              <span>Maplewood, OH</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card fade-in fade-in-delay-2" id="testimonial-2">
+          <div class="stars" aria-label="5 out of 5 stars" role="img">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "We called Hometown Shine for a move-out clean on a tight deadline and they delivered beyond expectations. The landlord couldn't believe the apartment looked better than when we moved in. We got every cent of our security deposit back. Worth every penny."
+          </blockquote>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=100&h=100&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Marcus D., a satisfied customer from Riverside Crossing, OH"
+              loading="lazy"
+            />
+            <div class="author-info">
+              <strong>Marcus D.</strong>
+              <span>Riverside Crossing, OH</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="testimonial-card fade-in fade-in-delay-4" id="testimonial-3">
+          <div class="stars" aria-label="5 out of 5 stars" role="img">★★★★★</div>
+          <blockquote class="testimonial-quote">
+            "As a small business owner I needed reliable commercial cleaning I didn't have to babysit. Tom set up a schedule that works around our store hours and I've never had to follow up once. My shop always looks sharp when customers walk in. Highly, highly recommend."
+          </blockquote>
+          <div class="testimonial-author">
+            <img
+              class="author-avatar"
+              src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=100&h=100&q=80&auto=format&fit=crop&crop=face"
+              alt="Portrait of Sandra M., a satisfied customer and business owner from Clover Hill, OH"
+              loading="lazy"
+            />
+            <div class="author-info">
+              <strong>Sandra M.</strong>
+              <span>Clover Hill, OH</span>
+            </div>
+          </div>
+        </article>
+
+      </div>
+      <!-- ===== END BUSINESS INFO ===== -->
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       5. GALLERY SECTION
+       =================================================== -->
+  <section id="gallery" aria-labelledby="gallery-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Before &amp; After</span>
+        <h2 id="gallery-heading" class="section-title">See the Hometown Shine Difference</h2>
+        <p class="section-sub">
+          Results don't lie. Click any image to enlarge — see what a real clean looks like.
+        </p>
+      </div>
+
+      <div class="gallery-grid" role="list" aria-label="Before and after cleaning gallery">
+
+        <!-- Pair 1 — Kitchen -->
+        <div class="gallery-pair fade-in" role="listitem">
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--before" aria-hidden="true">Before</span>
+            <img
+              src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=75&auto=format&fit=crop"
+              alt="Kitchen before cleaning: greasy stovetop, cluttered counters, dirty dishes in the sink"
+              loading="lazy"
+              data-lightbox="Kitchen Before"
+            />
+          </div>
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--after" aria-hidden="true">After</span>
+            <img
+              src="https://images.unsplash.com/photo-1556909172-54557c7e4fb7?w=600&q=75&auto=format&fit=crop"
+              alt="Kitchen after Hometown Shine cleaning: sparkling stovetop, clear organized counters, clean sink"
+              loading="lazy"
+              data-lightbox="Kitchen After"
+            />
+          </div>
+        </div>
+
+        <!-- Pair 2 — Bathroom -->
+        <div class="gallery-pair fade-in fade-in-delay-2" role="listitem">
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--before" aria-hidden="true">Before</span>
+            <img
+              src="https://images.unsplash.com/photo-1584622650111-993a426fbf0a?w=600&q=75&auto=format&fit=crop"
+              alt="Bathroom before cleaning: soap scum on tiles, grimy mirror, and stained fixtures"
+              loading="lazy"
+              data-lightbox="Bathroom Before"
+            />
+          </div>
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--after" aria-hidden="true">After</span>
+            <img
+              src="https://images.unsplash.com/photo-1552321554-5fefe8c9ef14?w=600&q=75&auto=format&fit=crop"
+              alt="Bathroom after Hometown Shine cleaning: gleaming tiles, spotless mirror, and fresh towels"
+              loading="lazy"
+              data-lightbox="Bathroom After"
+            />
+          </div>
+        </div>
+
+        <!-- Pair 3 — Living Room -->
+        <div class="gallery-pair fade-in fade-in-delay-4" role="listitem">
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--before" aria-hidden="true">Before</span>
+            <img
+              src="https://images.unsplash.com/photo-1549497538-303791108f95?w=600&q=75&auto=format&fit=crop"
+              alt="Living room before cleaning: dusty furniture, cluttered floor, and dirty carpeting"
+              loading="lazy"
+              data-lightbox="Living Room Before"
+            />
+          </div>
+          <div class="gallery-item">
+            <span class="gallery-label gallery-label--after" aria-hidden="true">After</span>
+            <img
+              src="https://images.unsplash.com/photo-1586023492125-27b2c045efd7?w=600&q=75&auto=format&fit=crop"
+              alt="Living room after Hometown Shine cleaning: dust-free surfaces, vacuumed carpet, and neatly arranged furniture"
+              loading="lazy"
+              data-lightbox="Living Room After"
+            />
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox -->
+  <div id="lightbox" role="dialog" aria-modal="true" aria-label="Image viewer" aria-hidden="true">
+    <button id="lightbox-close" aria-label="Close image viewer">✕</button>
+    <img id="lightbox-img" src="" alt="" />
+  </div>
+
+
+  <!-- ===================================================
+       6. PRICING SECTION
+       =================================================== -->
+  <section id="pricing" aria-labelledby="pricing-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Simple Pricing</span>
+        <h2 id="pricing-heading" class="section-title">Transparent Packages, No Surprises</h2>
+        <p class="section-sub">
+          Pick the plan that fits your home. Every quote is confirmed after a quick walkthrough — no hidden fees, ever.
+        </p>
+      </div>
+      <p class="pricing-note">💡 Prices shown are starting rates. Final quote provided after a brief phone or in-home walkthrough.</p>
+
+      <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+      <div class="pricing-grid">
+
+        <!-- Basic -->
+        <article class="pricing-card fade-in" id="pricing-basic">
+          <div>
+            <p class="pricing-tier">Tier 01</p>
+            <h3 class="pricing-name">Basic Clean</h3>
+          </div>
+          <div class="pricing-price">
+            <span class="from">Starting at</span>
+            <span class="amount">$95</span>
+            <span class="per">/ visit</span>
+          </div>
+          <p class="pricing-desc">Perfect for homes that already have a decent baseline and just need regular upkeep. Great for recurring weekly or bi-weekly clients.</p>
+          <div class="pricing-divider" aria-hidden="true"></div>
+          <ul class="pricing-features" aria-label="Basic Clean features">
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> All living areas dusted &amp; vacuumed</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Kitchen counters, stovetop &amp; sink</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Bathroom scrub &amp; disinfect</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Trash removal throughout</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Mopping of hard floors</li>
+            <li class="pricing-feature" style="opacity:.45;"><span aria-hidden="true">✕</span> Interior appliances</li>
+            <li class="pricing-feature" style="opacity:.45;"><span aria-hidden="true">✕</span> Baseboards &amp; window sills</li>
+          </ul>
+          <p class="pricing-disclaimer">Starting at $95 — final quote after a quick walkthrough</p>
+          <a href="#contact" class="btn btn--outline-dark" id="quote-btn-basic">Get This Quote</a>
+        </article>
+
+        <!-- Standard (featured) -->
+        <article class="pricing-card pricing-card--featured fade-in fade-in-delay-2" id="pricing-standard">
+          <div class="pricing-badge">Most Popular</div>
+          <div>
+            <p class="pricing-tier">Tier 02</p>
+            <h3 class="pricing-name">Standard Clean</h3>
+          </div>
+          <div class="pricing-price">
+            <span class="from">Starting at</span>
+            <span class="amount">$155</span>
+            <span class="per">/ visit</span>
+          </div>
+          <p class="pricing-desc">Our most popular package. Covers everything in Basic plus the detail work that makes your home truly feel fresh and cared-for.</p>
+          <div class="pricing-divider" aria-hidden="true"></div>
+          <ul class="pricing-features" aria-label="Standard Clean features">
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Everything in Basic Clean</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Interior appliances (microwave, oven)</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Baseboards, window sills &amp; ledges</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Ceiling fan blades &amp; light fixtures</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Interior windows (ground floor)</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Laundry room wipe-down</li>
+            <li class="pricing-feature" style="opacity:.45;"><span aria-hidden="true">✕</span> Carpet steam cleaning</li>
+          </ul>
+          <p class="pricing-disclaimer">Starting at $155 — final quote after a quick walkthrough</p>
+          <a href="#contact" class="btn btn--primary" id="quote-btn-standard">Get This Quote</a>
+        </article>
+
+        <!-- Deep Clean -->
+        <article class="pricing-card fade-in fade-in-delay-4" id="pricing-deep">
+          <div>
+            <p class="pricing-tier">Tier 03</p>
+            <h3 class="pricing-name">Deep Clean</h3>
+          </div>
+          <div class="pricing-price">
+            <span class="from">Starting at</span>
+            <span class="amount">$260</span>
+            <span class="per">/ visit</span>
+          </div>
+          <p class="pricing-desc">A complete top-to-bottom transformation. Ideal for first-time clients, spring cleaning, or homes that haven't been professionally cleaned in a while.</p>
+          <div class="pricing-divider" aria-hidden="true"></div>
+          <ul class="pricing-features" aria-label="Deep Clean features">
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Everything in Standard Clean</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Inside refrigerator &amp; dishwasher</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Grout scrubbing (tile areas)</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Cabinet doors &amp; drawer fronts</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Carpet spot treatment</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Wall scuff &amp; mark removal</li>
+            <li class="pricing-feature"><span class="check" aria-hidden="true">✔</span> Full linen change (if provided)</li>
+          </ul>
+          <p class="pricing-disclaimer">Starting at $260 — final quote after a quick walkthrough</p>
+          <a href="#contact" class="btn btn--outline-dark" id="quote-btn-deep">Get This Quote</a>
+        </article>
+
+      </div>
+      <!-- ===== END BUSINESS INFO ===== -->
+    </div>
+  </section>
+
+
+  <!-- ===================================================
+       7. QUOTE / CONTACT SECTION
+       =================================================== -->
+  <section id="contact" aria-labelledby="contact-heading">
+    <div class="container">
+      <div class="section-header section-header--center">
+        <span class="section-label">Get In Touch</span>
+        <h2 id="contact-heading" class="section-title">Ready for a Cleaner Home?</h2>
+        <p class="section-sub">
+          Fill out the form and we'll get back to you within a couple of hours with a personalized quote — no obligation, no pressure.
+        </p>
+      </div>
+
+      <div class="contact-grid">
+
+        <!-- Contact Info Column -->
+        <div class="contact-info fade-in">
+          <h3 class="contact-info-title">Reach Us Any Time</h3>
+
+          <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+          <div class="contact-details">
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📞</div>
+              <div class="contact-detail-text">
+                <strong>Phone</strong>
+                <a href="tel:+16145550198" aria-label="Call Hometown Shine at (614) 555-0198">(614) 555-0198</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">✉️</div>
+              <div class="contact-detail-text">
+                <strong>Email</strong>
+                <a href="mailto:hello@hometownshine.com" aria-label="Email us at hello@hometownshine.com">hello@hometownshine.com</a>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">📍</div>
+              <div class="contact-detail-text">
+                <strong>Service Area</strong>
+                <p>Maplewood · Riverside Crossing · Clover Hill · Elmfield · Sunbury Township — and surrounding communities within 30 miles.</p>
+              </div>
+            </div>
+
+            <div class="contact-detail">
+              <div class="contact-detail-icon" aria-hidden="true">🕐</div>
+              <div class="contact-detail-text">
+                <strong>Business Hours</strong>
+                <p>Mon–Fri: 7:00 AM – 6:00 PM<br>Saturday: 8:00 AM – 4:00 PM<br>Sunday: By appointment</p>
+              </div>
+            </div>
+
+          </div>
+          <!-- ===== END BUSINESS INFO ===== -->
+
+          <!-- Map Embed Placeholder -->
+          <div class="map-embed">
+            <!-- TODO: Replace with real Google Maps embed for client's service area -->
+            <iframe
+              title="Hometown Shine Cleaning Service Area — Maplewood, Ohio"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d96652.27836362554!2d-82.99879!3d40.098400!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8838f08a10010b35%3A0x9f38ef8440c02b7d!2sMaplewood%2C%20OH!5e0!3m2!1sen!2sus!4v1699000000000!5m2!1sen!2sus"
+              width="600"
+              height="300"
+              style="border:0;"
+              allowfullscreen=""
+              loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              aria-label="Google Map showing Hometown Shine Cleaning service area around Maplewood, Ohio"
+            ></iframe>
+          </div>
+        </div>
+
+        <!-- Quote Form Column -->
+        <div class="quote-form-wrap fade-in fade-in-delay-2" id="quote-form-wrap">
+          <h3 class="quote-form-title">Get Your Free Quote</h3>
+          <p class="quote-form-sub">Takes about 60 seconds. We'll follow up same day!</p>
+
+          <!-- TODO: connect to Formspree / Netlify Forms / EmailJS
+               Replace action="" with your form endpoint, e.g.:
+               action="https://formspree.io/f/YOUR_FORM_ID" method="POST"
+          -->
+          <form
+            id="quote-form"
+            action="#"
+            method="POST"
+            novalidate
+            aria-label="Free quote request form"
+          >
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="field-name">Full Name <span class="required-star" aria-hidden="true">*</span></label>
+                <input
+                  class="form-control"
+                  type="text"
+                  id="field-name"
+                  name="name"
+                  placeholder="Sarah Johnson"
+                  required
+                  autocomplete="name"
+                  aria-required="true"
+                  aria-describedby="error-name"
+                />
+                <span class="form-error-msg" id="error-name" role="alert">Please enter your full name.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="field-phone">Phone Number <span class="required-star" aria-hidden="true">*</span></label>
+                <input
+                  class="form-control"
+                  type="tel"
+                  id="field-phone"
+                  name="phone"
+                  placeholder="(614) 555-0000"
+                  required
+                  autocomplete="tel"
+                  aria-required="true"
+                  aria-describedby="error-phone"
+                />
+                <span class="form-error-msg" id="error-phone" role="alert">Please enter a valid phone number.</span>
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="field-email">Email Address <span class="required-star" aria-hidden="true">*</span></label>
+              <input
+                class="form-control"
+                type="email"
+                id="field-email"
+                name="email"
+                placeholder="sarah@example.com"
+                required
+                autocomplete="email"
+                aria-required="true"
+                aria-describedby="error-email"
+              />
+              <span class="form-error-msg" id="error-email" role="alert">Please enter a valid email address.</span>
+            </div>
+
+            <div class="form-group">
+              <label for="field-address">Home Address / City <span class="required-star" aria-hidden="true">*</span></label>
+              <input
+                class="form-control"
+                type="text"
+                id="field-address"
+                name="address"
+                placeholder="123 Maple Ave, Maplewood, OH"
+                required
+                autocomplete="street-address"
+                aria-required="true"
+                aria-describedby="error-address"
+              />
+              <span class="form-error-msg" id="error-address" role="alert">Please enter your address or city.</span>
+            </div>
+
+            <div class="form-row">
+              <div class="form-group">
+                <label for="field-service">Service Needed <span class="required-star" aria-hidden="true">*</span></label>
+                <select
+                  class="form-control"
+                  id="field-service"
+                  name="service"
+                  required
+                  aria-required="true"
+                  aria-describedby="error-service"
+                >
+                  <option value="" disabled selected>Select a service…</option>
+                  <option value="regular">Regular House Cleaning</option>
+                  <option value="deep">Deep Cleaning</option>
+                  <option value="movein">Move-In / Move-Out Cleaning</option>
+                  <option value="commercial">Office &amp; Commercial Cleaning</option>
+                  <option value="postconstruction">Post-Construction Cleanup</option>
+                  <option value="carpet">Carpet &amp; Upholstery Cleaning</option>
+                  <option value="other">Not Sure — I'd Like Advice</option>
+                </select>
+                <span class="form-error-msg" id="error-service" role="alert">Please select a service.</span>
+              </div>
+
+              <div class="form-group">
+                <label for="field-date">Preferred Date</label>
+                <input
+                  class="form-control"
+                  type="date"
+                  id="field-date"
+                  name="preferred_date"
+                  autocomplete="off"
+                />
+              </div>
+            </div>
+
+            <div class="form-group">
+              <label for="field-notes">Additional Notes</label>
+              <textarea
+                class="form-control"
+                id="field-notes"
+                name="notes"
+                placeholder="Tell us a bit about your home (sq footage, pets, specific areas of concern, etc.)…"
+                rows="4"
+              ></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary form-submit-btn" id="form-submit-btn">
+              Send My Free Quote Request →
+            </button>
+
+          </form>
+
+          <!-- Success Message (shown after valid submission) -->
+          <div class="form-success" id="form-success" aria-live="polite" aria-atomic="true">
+            <div class="form-success-icon" aria-hidden="true">🎉</div>
+            <h3>You're all set!</h3>
+            <p>Thank you! We've received your request and will reach out within a few hours with your personalized quote. We can't wait to make your home shine!</p>
+            <a href="#services" class="btn btn--green" style="margin-top: 1rem;">Explore Our Services</a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+</main>
+
+
+<!-- ======================================================
+     FOOTER
+     ====================================================== -->
+<footer id="site-footer" role="contentinfo">
+  <div class="container">
+    <div class="footer-grid">
+
+      <!-- Brand Column -->
+      <div class="footer-brand">
+        <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+        <a href="#hero" class="logo" aria-label="Hometown Shine Cleaning — Back to top">
+          <div class="logo-icon" aria-hidden="true">✨</div>
+          <div class="logo-text">
+            Hometown Shine
+            <span>Cleaning Co.</span>
+          </div>
+        </a>
+        <p>
+          Family-owned and operated in Maplewood, Ohio since 2015.
+          We clean homes and offices across the county with care,
+          consistency, and a personal touch you won't find anywhere else.
+        </p>
+        <!-- ===== END BUSINESS INFO ===== -->
+
+        <!-- Social Icons — Replace href="#" with real profile URLs for client -->
+        <div class="footer-social" aria-label="Social media links">
+          <a href="#" class="footer-social-link" aria-label="Hometown Shine on Facebook" title="Facebook">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M16 8.049c0-4.446-3.582-8.05-8-8.05C3.58 0-.002 3.603-.002 8.05c0 4.017 2.926 7.347 6.75 7.951v-5.625h-2.03V8.05H6.75V6.275c0-2.017 1.195-3.131 3.022-3.131.876 0 1.791.157 1.791.157v1.98h-1.009c-.993 0-1.303.621-1.303 1.258v1.51h2.218l-.354 2.326H9.25V16c3.824-.604 6.75-3.934 6.75-7.951z"/></svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Hometown Shine on Instagram" title="Instagram">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0C5.829 0 5.556.01 4.703.048 3.85.088 3.269.222 2.76.42a3.917 3.917 0 0 0-1.417.923A3.927 3.927 0 0 0 .42 2.76C.222 3.268.087 3.85.048 4.7.01 5.555 0 5.827 0 8.001c0 2.172.01 2.444.048 3.297.04.852.174 1.433.372 1.942.205.526.478.972.923 1.417.444.445.89.719 1.416.923.51.198 1.09.333 1.942.372C5.555 15.99 5.827 16 8 16s2.444-.01 3.298-.048c.851-.04 1.434-.174 1.943-.372a3.916 3.916 0 0 0 1.416-.923c.445-.445.718-.891.923-1.417.197-.509.332-1.09.372-1.942C15.99 10.445 16 10.173 16 8s-.01-2.445-.048-3.299c-.04-.851-.175-1.433-.372-1.941a3.926 3.926 0 0 0-.923-1.417A3.911 3.911 0 0 0 13.24.42c-.51-.198-1.092-.333-1.943-.372C10.443.01 10.172 0 7.998 0H8zm-.717 1.442h.718c2.136 0 2.389.007 3.232.046.78.035 1.204.166 1.486.275.373.145.64.319.92.599.28.28.453.546.598.92.11.281.24.705.275 1.485.039.843.047 1.096.047 3.231s-.008 2.389-.047 3.232c-.035.78-.166 1.203-.275 1.485a2.47 2.47 0 0 1-.599.919c-.28.28-.546.453-.92.598-.28.11-.704.24-1.485.276-.843.038-1.096.047-3.232.047s-2.39-.009-3.233-.047c-.78-.036-1.203-.166-1.485-.276a2.478 2.478 0 0 1-.92-.598 2.48 2.48 0 0 1-.6-.92c-.109-.281-.24-.705-.275-1.485-.038-.843-.046-1.096-.046-3.233 0-2.136.008-2.388.046-3.231.036-.78.166-1.204.276-1.486.145-.373.319-.64.599-.92.28-.28.546-.453.92-.598.282-.11.705-.24 1.485-.276.738-.034 1.024-.044 2.515-.045v.002zm4.988 1.328a.96.96 0 1 0 0 1.92.96.96 0 0 0 0-1.92zm-4.27 1.122a4.109 4.109 0 1 0 0 8.217 4.109 4.109 0 0 0 0-8.217zm0 1.441a2.667 2.667 0 1 1 0 5.334 2.667 2.667 0 0 1 0-5.334z"/></svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Hometown Shine on Nextdoor" title="Nextdoor">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 0a8 8 0 1 0 0 16A8 8 0 0 0 8 0zm0 4a4 4 0 1 1 0 8A4 4 0 0 1 8 4z"/></svg>
+          </a>
+          <a href="#" class="footer-social-link" aria-label="Hometown Shine on Google Business" title="Google Business">
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true"><path d="M15.545 6.558a9.42 9.42 0 0 1 .139 1.626c0 2.434-.87 4.492-2.384 5.885h.002C11.978 15.292 10.158 16 8 16A8 8 0 1 1 8 0a7.689 7.689 0 0 1 5.352 2.082l-2.284 2.284A4.347 4.347 0 0 0 8 3.166c-2.087 0-3.86 1.408-4.492 3.304a4.792 4.792 0 0 0 0 3.063h.003c.635 1.893 2.405 3.301 4.492 3.301 1.078 0 2.004-.276 2.722-.764h-.003a3.702 3.702 0 0 0 1.599-2.431H8v-3.08h7.545z"/></svg>
+          </a>
+        </div>
+      </div>
+
+      <!-- Services Column -->
+      <div>
+        <h4 class="footer-col-title">Services</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#service-regular">Regular House Cleaning</a></li>
+          <li><a href="#service-deep">Deep Cleaning</a></li>
+          <li><a href="#service-movein">Move-In / Move-Out</a></li>
+          <li><a href="#service-commercial">Office &amp; Commercial</a></li>
+          <li><a href="#service-postconstruction">Post-Construction</a></li>
+          <li><a href="#service-carpet">Carpet &amp; Upholstery</a></li>
+        </ul>
+      </div>
+
+      <!-- Quick Links Column -->
+      <div>
+        <h4 class="footer-col-title">Quick Links</h4>
+        <ul class="footer-links" role="list">
+          <li><a href="#about">About Us</a></li>
+          <li><a href="#testimonials">Customer Reviews</a></li>
+          <li><a href="#gallery">Before &amp; After Gallery</a></li>
+          <li><a href="#pricing">Pricing Packages</a></li>
+          <li><a href="#contact">Get a Free Quote</a></li>
+          <li><a href="#">Privacy Policy</a></li>
+        </ul>
+      </div>
+
+      <!-- Contact Column -->
+      <div>
+        <h4 class="footer-col-title">Contact Us</h4>
+        <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+        <div class="footer-contact-item">
+          <span class="icon" aria-hidden="true">📞</span>
+          <a href="tel:+16145550198">(614) 555-0198</a>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon" aria-hidden="true">✉️</span>
+          <a href="mailto:hello@hometownshine.com">hello@hometownshine.com</a>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon" aria-hidden="true">📍</span>
+          <p>Maplewood, OH &amp; surrounding communities</p>
+        </div>
+        <div class="footer-contact-item">
+          <span class="icon" aria-hidden="true">🕐</span>
+          <p>Mon–Fri 7am–6pm · Sat 8am–4pm</p>
+        </div>
+        <!-- ===== END BUSINESS INFO ===== -->
+      </div>
+
+    </div>
+
+    <!-- Footer Bottom Bar -->
+    <div class="footer-bottom">
+      <!-- ===== BUSINESS INFO — EDIT THESE FOR A REAL CLIENT ===== -->
+      <p>© <span id="footer-year">2025</span> Hometown Shine Cleaning Co. · Maplewood, OH · All rights reserved.</p>
+      <!-- ===== END BUSINESS INFO ===== -->
+      <p>Designed with ♥ for local business</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Scroll-to-Top -->
+<button id="scroll-top" aria-label="Scroll back to top">▲</button>
+
+<script src="script.js"></script>
+</body>
+</html>
